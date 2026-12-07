@@ -1,5 +1,5 @@
 # The multi-platform manifest is pinned; Dependabot maintains this reference.
-FROM node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c AS base
+FROM node:24.23.0-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS base
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 
