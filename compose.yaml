@@ -116,7 +116,7 @@ services:
       retries: 40
 
   mailpit:
-    image: axllent/mailpit:v1.33.0@sha256:9b3a463be15354c0f0eba91697d80e3e0d8a5623ef0e627cacc836bc17fd5231
+    image: axllent/mailpit:v1.35.0@sha256:e8e223dffcee725fc0e54371980e4c640a8994bcc38426a381f71988ef0749ec
     environment:
       MP_SMTP_TLS_CERT: /fixtures/smtp/server.crt
       MP_SMTP_TLS_KEY: /fixtures/smtp/server.key
